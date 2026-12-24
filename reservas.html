@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reserva</title>
+    <link rel="icon" type="image/png" href="favicon.png">
+    <style>
+        * { margin: 0; box-sizing: border-box; }
+body {
+  background: rgb(233, 242, 120);
+  color: rgb(18, 61, 38);
+  font-family: Arial, sans-serif;
+}
+header {
+  display: flex; justify-content: space-between; align-items: center;
+  padding: 20px 40px; font-weight: bold; letter-spacing: 1px;
+}
+nav a { color: rgb(18,61,38); text-decoration: none; margin-left: 24px; text-transform: uppercase; font-size: 14px; }
+.hero { text-align: center; padding: 60px 20px 70px; position: relative; }
+.hero h1 {
+  font-family: 'Arial Black', Arial, sans-serif;
+  font-size: 19vw; line-height: 0.85; letter-spacing: -4px;
+}
+.selo {
+  display: inline-block; background: rgb(242, 101, 34); color: rgb(18,61,38);
+  font-weight: bold; text-decoration: none; text-transform: uppercase;
+  padding: 26px 44px; border-radius: 50%; transform: rotate(-6deg);
+  margin-top: 26px; transition: transform 0.25s ease;
+}
+.selo:hover { transform: rotate(0deg) scale(1.06); }
+.intro { text-align: center; padding: 40px 20px; }
+.intro h2 { font-family: 'Arial Black', Arial, sans-serif; font-size: 54px; line-height: 1; }
+.intro p { margin-top: 18px; font-size: 18px; }
+section { max-width: 680px; margin: 0 auto; padding: 50px 20px; }
+section h2 { font-family: 'Arial Black', Arial, sans-serif; font-size: 40px; margin-bottom: 22px; }
+.prato {
+  display: flex; justify-content: space-between;
+  padding: 16px 4px; border-bottom: 2px dashed rgb(18,61,38);
+  font-size: 19px; font-weight: bold;
+}
+.botao {
+  display: inline-block; background: rgb(18,61,38); color: rgb(233,242,120);
+  text-decoration: none; font-weight: bold; text-transform: uppercase;
+  padding: 16px 40px; border-radius: 999px; margin-top: 22px;
+  transition: transform 0.2s ease;
+}
+.botao:hover { transform: translateY(-3px); }
+footer {
+  background: rgb(18,61,38); color: rgb(233,242,120);
+  text-align: center; padding: 44px 20px; font-weight: bold;
+}
+footer a { color: rgb(242,101,34); text-decoration: none; }
+::-webkit-scrollbar { width: 10px; }
+::-webkit-scrollbar-track { background: rgb(233,242,120); }
+::-webkit-scrollbar-thumb { background: rgb(18,61,38); border-radius: 999px; }
+html { scroll-behavior: smooth; }
+button {
+  background: transparent; color: rgb(18,61,38);
+  border: 2px solid rgb(18,61,38); border-radius: 999px;
+  padding: 10px 22px; font-weight: bold; cursor: pointer;
+  transition: all 0.2s ease;
+}
+button:hover { background: rgb(18,61,38); color: rgb(233,242,120); }
+    </style>
+</head>
+    <body>
+        <header>
+            <div class="logo">MACODEC
+                <a href="https://instagram.com/berto_prd" target="_blank"
+                   style="color:rgb(18,61,38);text-decoration:none;margin-left:14px">@berto_prd</a>
+              </div>
+          <nav>
+            <a href="#menu">Menu</a>
+            <a href="#reservas">Reservas</a>
+          </nav>
+        </header>
+        <section>
+            <h2>Reservar mesa</h2>
+            <p style="font-weight:bold;text-transform:uppercase">Pessoas</p>
+            <div style="display:flex;gap:10px;flex-wrap:wrap;margin:14px 0 28px">
+              <button data-pessoas="2">2</button>
+              <button data-pessoas="3">3</button>
+              <button data-pessoas="4">4</button>
+              <button data-pessoas="5">5</button>
+              <button data-pessoas="6+">6+</button>
+            </div>
+            <p style="font-weight:bold;text-transform:uppercase">Dia</p>
+            <div style="display:flex;gap:10px;flex-wrap:wrap;margin:14px 0 28px">
+              <button data-dia="Terça">Ter</button>
+              <button data-dia="Quarta">Qua</button>
+              <button data-dia="Quinta">Qui</button>
+              <button data-dia="Sexta">Sex</button>
+              <button data-dia="Sábado">Sáb</button>
+              <button data-dia="Domingo">Dom</button>
+            </div>
+            <p style="font-weight:bold;text-transform:uppercase">Hora</p>
+            <div style="display:flex;gap:10px;flex-wrap:wrap;margin:14px 0 34px">
+              <button data-hora="12h">12h</button>
+              <button data-hora="13h">13h</button>
+              <button data-hora="19h">19h</button>
+              <button data-hora="20h">20h</button>
+              <button data-hora="21h">21h</button>
+            </div>
+            <p id="resumo" style="font-weight:bold;margin-bottom:8px"></p>
+            <a id="confirmar" class="botao" target="_blank">Confirmar no WhatsApp</a>
+          </section>
+          </footer>
+          <script src="motion.js"></script>
+          <script src="reservas.js"></script>
+</body>
+</html>

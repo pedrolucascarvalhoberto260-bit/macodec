@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MacOdec</title>
+    <link rel="icon" type="image/png" href="favicon.png">
+    <style>
+        * { margin: 0; box-sizing: border-box; }
+body {
+  background: rgb(233, 242, 120);
+  color: rgb(18, 61, 38);
+  font-family: Arial, sans-serif;
+}
+header {
+  display: flex; justify-content: space-between; align-items: center;
+  padding: 20px 40px; font-weight: bold; letter-spacing: 1px;
+}
+nav a { color: rgb(18,61,38); text-decoration: none; margin-left: 24px; text-transform: uppercase; font-size: 14px; }
+.hero { text-align: center; padding: 60px 20px 70px; position: relative; }
+.hero h1 {
+  font-family: 'Arial Black', Arial, sans-serif;
+  font-size: 19vw; line-height: 0.85; letter-spacing: -4px;
+}
+.selo {
+  display: inline-block; background: rgb(242, 101, 34); color: rgb(18,61,38);
+  font-weight: bold; text-decoration: none; text-transform: uppercase;
+  padding: 26px 44px; border-radius: 50%; transform: rotate(-6deg);
+  margin-top: 26px; transition: transform 0.25s ease;
+}
+.selo:hover { transform: rotate(0deg) scale(1.06); }
+.intro { text-align: center; padding: 40px 20px; }
+.intro h2 { font-family: 'Arial Black', Arial, sans-serif; font-size: 54px; line-height: 1; }
+.intro p { margin-top: 18px; font-size: 18px; }
+section { max-width: 680px; margin: 0 auto; padding: 50px 20px; }
+section h2 { font-family: 'Arial Black', Arial, sans-serif; font-size: 40px; margin-bottom: 22px; }
+.prato {
+  display: flex; justify-content: space-between;
+  padding: 16px 4px; border-bottom: 2px dashed rgb(18,61,38);
+  font-size: 19px; font-weight: bold;
+}
+.botao {
+  display: inline-block; background: rgb(18,61,38); color: rgb(233,242,120);
+  text-decoration: none; font-weight: bold; text-transform: uppercase;
+  padding: 16px 40px; border-radius: 999px; margin-top: 22px;
+  transition: transform 0.2s ease;
+}
+.botao:hover { transform: translateY(-3px); }
+footer {
+  background: rgb(18,61,38); color: rgb(233,242,120);
+  text-align: center; padding: 44px 20px; font-weight: bold;
+}
+footer a { color: rgb(242,101,34); text-decoration: none; }
+::-webkit-scrollbar { width: 10px; }
+::-webkit-scrollbar-track { background: rgb(233,242,120); }
+::-webkit-scrollbar-thumb { background: rgb(18,61,38); border-radius: 999px; }
+html { scroll-behavior: smooth; }
+    </style>
+</head>
+
+    <body>
+        <header>
+            <div class="logo">MACODEC
+                <a href="https://instagram.com/berto_prd" target="_blank"
+                   style="color:rgb(18,61,38);text-decoration:none;margin-left:14px">@berto_prd</a>
+              </div>
+          <nav>
+            <a href="#menu">Menu</a>
+            <a href="#reservas">Reservas</a>
+          </nav>
+        </header>
+      
+        <main class="hero">
+          <h1>NOVI<br>DADE</h1>
+          <h2>LOREM IPSUM, DOLOR SIT AMET.</h2>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>  
+          <a class="selo" href="#reservas">Reservar mesa</a>
+          <div style="display:inline-block;background:rgb(18,61,38);color:rgb(233,242,120);
+  padding:16px 32px;border-radius:999px;font-weight:bold;margin-top:34px">
+  Seg: Fechado · Ter–Sex: 11h–22h · Sáb–Dom: 12h–23h
+</div>
+        </main>
+      
+        <section class="intro">
+          <h2>AMANTES DE COMIDA, É HORA DE CELEBRAR.</h2>
+          <p>Somos a MacOdec: a hamburgueria dos teus sonhos em Vila Real.</p>
+          <img src="burger.png" alt="Burger MacOdec" style="width:min(520px,90vw);border-radius:36px;margin-top:36px">
+        </section>
+      
+        <section id="menu">
+          <h2>Menu</h2>
+          <div class="prato"><span>Codec Burger</span><strong>9,50€</strong></div>
+          <div class="prato"><span>Byte Chicken</span><strong>8,90€</strong></div>
+          <div class="prato"><span>Debug Fries</span><strong>3,50€</strong></div>
+          <div class="prato"><span>Syntax Shake</span><strong>4,50€</strong></div>
+        </section>
+      
+        <section id="reservas">
+          <h2>Reservas</h2>
+          <p>Ter–Sex 11h–22h · Sáb–Dom 12h–23h · Rua Central, Vila Real</p>
+          <a class="botao" href="reservas.html" target="_blank">Reservar mesa</a>
+        </section>
+      
+        <footer>
+            <h2 style="font-family:'Arial Black',Arial,sans-serif;font-size:44px;margin-bottom:30px">LOREM IPSUM DOLOR!</h2>
+            <p>Mapa do site · Menu · Reservas</p>
+            <p>Rua Central, Vila Real · 900 000 000 · ola@macodec.pt</p>
+            <p>Seg: Fechado · Ter–Sex: 11h–22h · Sáb–Dom: 12h–23h</p>
+            <p style="margin-top:24px">MacOdec ·
+              <a href="https://instagram.com/berto_prd" target="_blank">@berto_prd</a>
+            </p>
+          </footer>
+          <script src="motion.js"></script>
+          <script src="reservas.js"></script>
+</body>
+</html>
